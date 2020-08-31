@@ -1,5 +1,4 @@
-![Exhibit Item Inspector](https://i.ibb.co/W5pp5mb/scriptableobject-exhibititem.png)
-<!-- .element style="width: 50px; height: 50px" -->
+<img src="https://i.ibb.co/W5pp5mb/scriptableobject-exhibititem.png" width="40%">
 
 - **Sub Type**: 
 - **Name**: 
