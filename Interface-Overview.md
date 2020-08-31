@@ -1,6 +1,6 @@
-> If you've never used Unity before, you may want to check out this [Using the Unity Interface](https://learn.unity.com/tutorial/using-the-unity-interface) tutorial before continuing.
+> ℹ️ If you've never used Unity before, you may want to check out this [Using the Unity Interface](https://learn.unity.com/tutorial/using-the-unity-interface) tutorial before continuing.
 
-### Project Assets Folders
+### Project Pane Folders
 **📁 Common Assets**: Several textures, materials, and shaders used in the base game are included here. By using these assets on your mod's meshes they will look consistent with the other items in the game.
 
 **📁 Examples**: The Mesh, Prefab, and Data assets for different item types can be found here. You can refer to them to see how they're set up when creating your own.
