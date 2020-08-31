@@ -5,7 +5,7 @@
 
 **📁 Examples**: The Mesh, Prefab, and Data assets for different item types can be found here. You can refer to them to see how they're set up when creating your own.
 
-**📁 Mods**: This is where your mods and their associated assets go. 
+**📁 Mods** (see [Create An Exhibit Item Mod](https://github.com/ViewportGames/MondoMuseumModding/wiki/Create-An-Exhibit-Item-Mod)): This is where your mods and their associated assets go. 
 
 **📁 Scripts**: These scripts are for the modding Unity project, and Mondo Museum's item data structures. Unfortunately modding new code into Mondo Museum is not supported, so changing anything in these scripts will break the game.
 
@@ -13,12 +13,6 @@
 
 **📁 Packages** (see [Setting Up Unity](https://github.com/ViewportGames/MondoMuseumModding/wiki/Setting-Up-Unity)): The Unity Packages required by the Mondo Museum Modding Project. It should contain **Asset Bundle Browser** and **Editor Coroutines**, and can be ignored.
 
-### Mod Folder Structure
-
-
-
-Overview of Unity Project folder structure, different files, any setup needed (opening the Asset Bundle Creator), overview of inspector.
-Creating Your First Mod
 
 Links to pages for creating a mod using existing assets
 
