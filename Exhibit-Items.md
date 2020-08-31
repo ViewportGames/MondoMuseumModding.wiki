@@ -1,0 +1,1 @@
+Overview of Exhibit Item scriptable object
