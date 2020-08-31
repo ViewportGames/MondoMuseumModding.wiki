@@ -5,6 +5,5 @@
    - Install the `Asset Bundle Browser` and `Editor Coroutines` packages from Unity's Package Manager.
    - Import the [latest release](https://github.com/ViewportGames/MondoMuseumModding/releases) of Mondo-Museum-Modding.unitypackage.
 
-**2. [Interface Overview](https://github.com/ViewportGames/MondoMuseumModding/wiki/Interface-Overview)**
-   - Select menu item "Mondo Museum > Setup New Mod Folder"
-   - Read the wiki How-To pages to learn how to make mods and publish them to the Steam Workshop.
+**2. [Your First Mod](https://github.com/ViewportGames/MondoMuseumModding/wiki/Your-First-Mod)**
+  - Learn how to create an Exhibit Item, publish it on the Steam Workshop, and view it in the game.
