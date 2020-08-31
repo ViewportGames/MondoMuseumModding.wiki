@@ -1,5 +1,3 @@
-How To Create An Exhibit Item
-
 ![](https://i.ibb.co/L5510xd/mod-projectpanel.png)
 
 > ℹ️ The Project panel doesn't look like the above image in the default Unity interface layout, but this way you can see all of the folders and files at once.
