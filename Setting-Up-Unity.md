@@ -9,5 +9,5 @@
 
 **3. Import the Mondo Museum Modding Unity Package**
 
-* Download the latest release of the modding package.
+* Download the latest release of `Mondo-Museum-Modding.unitypackage`: [https://github.com/ViewportGames/MondoMuseumModding/releases](https://github.com/ViewportGames/MondoMuseumModding/releases)
 * Select menu item _Assets > Import Package > Custom Package..._ and choose the downloaded .unitypackage. Once it has unpacked in Unity, select "Import".
