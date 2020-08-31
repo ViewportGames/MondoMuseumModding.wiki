@@ -26,3 +26,5 @@ Create item data
 Create asset bundle
 
 Publish to steam
+
+Subscribe and view in game
