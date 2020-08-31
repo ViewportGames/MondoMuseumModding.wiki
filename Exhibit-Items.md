@@ -1,5 +1,5 @@
 ![Exhibit Item Inspector](https://i.ibb.co/W5pp5mb/scriptableobject-exhibititem.png)
-<!-- .element height="50%" width="50%" -->
+<!-- .element style="width: 50%; height: 50%" -->
 
 - **Sub Type**: 
 - **Name**: 
