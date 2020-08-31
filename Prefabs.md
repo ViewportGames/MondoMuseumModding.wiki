@@ -1,0 +1,1 @@
+How placeable prefabs should be set up
