@@ -1,6 +1,6 @@
 **The Steam Workshop Utility** (_Window > Steam Workshop Utility_)
 
-![](https://i.ibb.co/7WXDwCw/workshop-utility.png)
+![](https://i.ibb.co/DrYVwfk/workshop-utility.png)
 
 - **Open Steam Workshop Button**: Launches Steam and goes to the Mondo Museum Workshop page. 
 - **Refresh Button**: Attempts to connect to Steam again if it wasn't open or there was a connection error.
@@ -28,7 +28,7 @@ You can test your mod without making it visible to everyone else on the Mondo Mu
 
 ***
 
-**Publishing Your Mod**
+**Releasing Your Mod**
 
 The Steam Workshop Utility lets you upload your mod's content and most of its metadata, but you'll need to do a few things in Steam to get it ready for other players to view and subscribe to on the Mondo Museum Workshop.
 
