@@ -1,4 +1,4 @@
-Mondo Museum Mods are distributed as Asset Bundles. You can think of them as a .zip file of your mod folder, but in a format Mondo Museum can read and load very easily.
+Mondo Museum Mods are distributed as Unity Asset Bundles. You can think of them as a .zip file of your mod folder, but in a format Mondo Museum can read and load very easily.
 
 **AssetBundle Browser** (_Window > AssetBundle Browser_)
 
@@ -36,6 +36,6 @@ The build process will have created some "junk" asset bundles along with the imp
 
 In the above image you can see the OSX Universal folder contains only two items: `babyyoda` and `babyyoda.museum`. These are the only files actually needed. `common`, `common.data`, `Windows`, and `OSX Universal` should be deleted. You can do this manually or right-click the folder and select _Mondo Museum Helpers > Cleanup Bundles_ from the context menu.
 
-> ℹ️ The reason we have a `common` asset bundle that is built and then immediately deleted is so that assets in the base game can be used without being duplicated and added to your mod's asset bundle, adding unnecessary texture memory overhead. If you look at the `common` bundle on the AssetBundle Browser Configure tab, you'll see it contains assets I've indicated are already in the base game. And since they're already present in this bundle, when creating your mod's bundle the AssetBundle Browser will know it doesn't need to add them again.
+> ℹ️ The reason we have a `common` asset bundle that is built and then immediately deleted is so that assets in the base game can be used without being duplicated and added to your mod's asset bundle, adding unnecessary texture memory overhead. If you look at the `common` bundle on the AssetBundle Browser Configure tab, you'll see it contains assets I've indicated are already in the base game. And since they're already present in this bundle, when creating your mod's bundle the AssetBundle Browser will know that those assets can be skipped.
 
 You’re now ready to upload your mod to the Steam Workshop!
