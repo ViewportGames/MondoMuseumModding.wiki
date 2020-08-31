@@ -14,3 +14,5 @@
 
 **Best Practices**
 - [Meshes](https://github.com/ViewportGames/MondoMuseumModding/wiki/Meshes)
+- Prefabs
+- Icon Sprites
