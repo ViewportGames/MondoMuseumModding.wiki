@@ -34,7 +34,7 @@ The Steam Workshop Utility lets you upload your mod's content and most of its me
 
 The quickest way to navigate to your mod's Workshop page is to select it in the Steam Workshop Utility and click the "View" button. You should see a sidebar titled "Owner Controls".
 
-![](https://i.ibb.co/4WdR1Hs/workshop-ownercontrols.png)
+![](https://i.ibb.co/Bf1YMdt/workshop-ownercontrols.png)
 
 - **Edit title & description**: This is the same as using the Workshop Utility's title and description fields, but maybe easier for small edits.
 - **Add/edit images & videos**: The Workshop Utility only lets you upload the thumbnail that is seen when browsing mods. Here you can add high resolution screenshots or video to better show off your mod.
