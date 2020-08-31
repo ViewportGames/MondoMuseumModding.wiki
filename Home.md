@@ -1,7 +1,7 @@
 ### Quick Start
 
 **1. [Setting Up Unity](https://github.com/ViewportGames/MondoMuseumModding/wiki/Setting-Up-Unity)**
-   - Install Unity 2019.4 (LTS)
+   - Install **Unity 2019.4 (LTS)**
    - Install the **Asset Bundle Browser** and **Editor Coroutines** packages from Package Manager.
    - Import the latest release of the Mondo Museum Modding package.
 
