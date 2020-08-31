@@ -12,25 +12,3 @@
 **📁 Steamworks 2.3.2**: The API for the Steam Workshop Utility that lets you publish mods. You don't need to touch this.
 
 **📁 Packages** (see [Setting Up Unity](https://github.com/ViewportGames/MondoMuseumModding/wiki/Setting-Up-Unity)): The Unity Packages required by the Mondo Museum Modding Project. It should contain **Asset Bundle Browser** and **Editor Coroutines**, and can be ignored.
-
-
-Links to pages for creating a mod using existing assets
-
-Creating Meshes
-
-Exporting a Mesh
-Modelling Best Practices
-Modelling Software Tutorials
-
-Creating Textures
-
-Exporting a Texture
-Texture Best Practices
-Image Editing Software Tutorials
-
-Building a Mod with Unity Asset Bundles
-
-Setting up the asset bundle
-Building the asset bundle
-
-Publishing to Steam Workshop
