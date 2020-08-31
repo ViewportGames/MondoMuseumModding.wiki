@@ -2,8 +2,8 @@
 
 **1. [Setting Up Unity](https://github.com/ViewportGames/MondoMuseumModding/wiki/Setting-Up-Unity)**
    - Install **Unity 2019.4 (LTS)**
-   - Install the **Asset Bundle Browser** and **Editor Coroutines** packages from Package Manager.
-   - Import the latest release of the Mondo Museum Modding package.
+   - Install the `Asset Bundle Browser` and `Editor Coroutines` packages from Unity's Package Manager.
+   - Import the [latest release](https://github.com/ViewportGames/MondoMuseumModding/releases) of Mondo-Museum-Modding.unitypackage.
 
 **2. [Interface Overview](https://github.com/ViewportGames/MondoMuseumModding/wiki/Interface-Overview)**
    - Select menu item "Mondo Museum > Setup New Mod Folder"
