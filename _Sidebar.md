@@ -12,7 +12,7 @@
 **Game Items**
 - [Exhibit Items](https://github.com/ViewportGames/MondoMuseumModding/wiki/Exhibit-Items)
 
-**Unity Assets**
+**Assets & Best Practices**
 - [Meshes](https://github.com/ViewportGames/MondoMuseumModding/wiki/Meshes)
 - [Prefabs](https://github.com/ViewportGames/MondoMuseumModding/wiki/Prefabs)
 - [Materials](https://github.com/ViewportGames/MondoMuseumModding/wiki/Materials)
