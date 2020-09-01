@@ -17,5 +17,5 @@
 **Materials**
 - Material Creation Mode: `None`
 
-### Exporting Mesh from Blender
+### Blender and Unity
 - How to export a mesh with correct rotation and scale: [https://www.immersivelimit.com/tutorials/blender-to-unity-export-correct-scale-rotation](https://www.immersivelimit.com/tutorials/blender-to-unity-export-correct-scale-rotation)
