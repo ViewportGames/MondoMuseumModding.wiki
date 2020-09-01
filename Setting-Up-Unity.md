@@ -5,7 +5,7 @@
 
 **2. Add Required Packages**
 
-* In the Unity Package Manager (menu item _Window > Package Manager_), install **Asset Bundle Browser** and **Editor Coroutines**.
+* In the Unity Package Manager (menu item _Window > Package Manager_), install the following packages: `Asset Bundle Browser`, `Editor Coroutines`, `Post Processing`, and `Unity Recorder`. You will have to select _Advanced > Show preview packages_ on the Package Manager in order to show `Unity Recorder`.
 
 **3. Import the Mondo Museum Modding Unity Package**
 
