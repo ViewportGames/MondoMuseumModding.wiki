@@ -1,7 +1,8 @@
-<img src="https://i.ibb.co/W5pp5mb/scriptableobject-exhibititem.png" width="40%">
+![](https://i.ibb.co/L8scP6L/scriptableobject-exhibititem.png)
 
 - **Item Type**: `Exhibit Item`
 - **Sub Type**: `Display Case` is the standard display type, placed on the floor with customizable tables. `Wall Frame` is for objects placed on walls with customizable frames.
+- **UI Sorting Tags**: `Exhibit Items` should always be selected for now. The other ones will be used when additional item modding is added.
 - **Name**: Item name displayed in game.
 - **Description**: Item description displayed in game.
 - **Collection Id**: This determines how the exhibit item is sorted into Collections. The format is "Category/Collection". You can create your own or use existing ones.
