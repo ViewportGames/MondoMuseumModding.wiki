@@ -15,4 +15,5 @@
 **Best Practices**
 - [Meshes](https://github.com/ViewportGames/MondoMuseumModding/wiki/Meshes)
 - [Prefabs](https://github.com/ViewportGames/MondoMuseumModding/wiki/Prefabs)
+- [Materials](https://github.com/ViewportGames/MondoMuseumModding/wiki/Materials)
 - [Icon Sprites](https://github.com/ViewportGames/MondoMuseumModding/wiki/Icon-Sprites)
