@@ -7,11 +7,15 @@
 
 **📁 Mods**: This is where your mods and their associated assets go. See the **Mod Folders** section below for more details.
 
+**📁 Scenes**: Contains the Screen Capture Scene for easily making icons for your item mods (See [Assets: Icon Sprites](https://github.com/ViewportGames/MondoMuseumModding/wiki/Icon-Sprites)).
+
 **📁 Scripts**: These scripts are for the modding Unity project, and Mondo Museum's item data structures. Unfortunately modding new code into Mondo Museum is not supported, so changing anything in these scripts will break the game and the modding project.
 
 **📁 Steamworks 2.3.2**: The API for the Steam Workshop Utility that lets you publish mods. You don't need to touch this.
 
-**📁 Packages** (see [Setting Up Unity](https://github.com/ViewportGames/MondoMuseumModding/wiki/Setting-Up-Unity)): The Unity Packages required by the Mondo Museum Modding Project. It should contain **Asset Bundle Browser** and **Editor Coroutines**, and can be ignored.
+**📁 StreamingAssets**: Images from the Screen Capture Scene that you can turn into icons are saved here (See [Assets: Icon Sprites](https://github.com/ViewportGames/MondoMuseumModding/wiki/Icon-Sprites)).
+
+**📁 Packages** (see [Setting Up Unity](https://github.com/ViewportGames/MondoMuseumModding/wiki/Setting-Up-Unity)): The Unity Packages required by the Mondo Museum Modding Project, and some others that were installed by default. It can be ignored.
 
 ***
 
