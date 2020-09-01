@@ -2,7 +2,7 @@
 
 See the Prefabs included in the project's Examples folder for reference.
 
-To create a Prefab you'll first need a Mesh (See [Best Practices: Meshes](https://github.com/ViewportGames/MondoMuseumModding/wiki/Meshes)) and Material (See [Best Practices: Materials](https://github.com/ViewportGames/MondoMuseumModding/wiki/Materials)) for your item.
+To create a Prefab you'll first need a Mesh (See [Assets: Meshes](https://github.com/ViewportGames/MondoMuseumModding/wiki/Meshes)) and Material (See [Assets: Materials](https://github.com/ViewportGames/MondoMuseumModding/wiki/Materials)) for your item.
 
 1. Drag your item's Mesh into the Scene.
 2. Select it and make sure the Position on its Transform component is set to `0, 0, 0`.
