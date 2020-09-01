@@ -6,8 +6,8 @@
 - **Description**: Item description displayed in game.
 - **Collection Id**: This determines how the exhibit item is sorted into Collections. The format is "Category/Collection". You can create your own or use existing ones.
 - **Rarity**: Influences the prestige received from visitors viewing the item.
-- **Icon Sprite**: The icon for the item that appears in the game UI. See [Best Practices: Icon Sprites](https://github.com/ViewportGames/MondoMuseumModding/wiki/Icon-Sprites)
-- **Main Prefab**: The exhibit item. See [Best Practices: Prefabs](https://github.com/ViewportGames/MondoMuseumModding/wiki/Prefabs)
+- **Icon Sprite**: The icon for the item that appears in the game UI. See [Assets: Icon Sprites](https://github.com/ViewportGames/MondoMuseumModding/wiki/Icon-Sprites)
+- **Main Prefab**: The exhibit item. See [Assets: Prefabs](https://github.com/ViewportGames/MondoMuseumModding/wiki/Prefabs)
 - **Wall Frame Dimensions** (Wall Frame Sub Type): Used to generate an appropriately sized frame.
 - **Frame Padding** (Wall Frame Sub Type): The space between the item and its frame.
 - **Placement Size**: The size of the Display Case that will be used for this item. For Wall Frame items, it's the rough length of the item (1x1, 1x2, 1x3, or 1x4).
