@@ -13,6 +13,16 @@ To create a Prefab you'll first need a Mesh (See [Assets: Meshes](https://github
 
 ***
 
+**Special Colliders for Large Exhibit Items**
+
+Sometimes you'll have an exhibit item where parts of it extend over the edges of the display case. By default, the game only checks if the display case is colliding with anything when determining valid object placement. Adding additional colliders to the prefab will make the game recognise that a T-Rex tail clipping through an adjacent wall is also an invalid placement position.
+
+In the Unity Modding Project, see the example "Special Colliders".
+
+
+
+***
+
 **Fixing Rotation**
 
 If your mesh has a wacky rotation and you want to fix it within Unity, you need to make the mesh a child of an empty GameObject before rotating it.
