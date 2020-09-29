@@ -16,8 +16,9 @@ See "Animation & Particles" example provided in the Unity Modding Project.
 
 ### Particle Systems
 
-[Unity Learn: Introduction to Particle Systems](https://learn.unity.com/tutorial/introduction-to-particle-systems)
-[Unity Manual: Particle System](https://docs.unity3d.com/Manual/class-ParticleSystem.html)
+**Resources**
+- [Unity Learn: Introduction to Particle Systems](https://learn.unity.com/tutorial/introduction-to-particle-systems)
+- [Unity Manual: Particle System](https://docs.unity3d.com/Manual/class-ParticleSystem.html)
 
 > ℹ️ The most important thing to know is that, like in the example, **Particle System game objects must be disabled in the hierarchy**. This is because of some weirdness in setting them up in the game so they react correctly to game speed changes or pausing.
 
