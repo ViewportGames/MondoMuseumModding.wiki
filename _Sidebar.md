@@ -6,6 +6,7 @@
 3. [Your First Mod](https://github.com/ViewportGames/MondoMuseumModding/wiki/Your-First-Mod)
 
 **How To**
+- [Generate Paintings](https://github.com/ViewportGames/MondoMuseumModding/wiki/Generate-Paintings-from-an-Image)
 - [Create Asset Bundles](https://github.com/ViewportGames/MondoMuseumModding/wiki/Create-Asset-Bundles)
 - [Publish to Steam Workshop](https://github.com/ViewportGames/MondoMuseumModding/wiki/Publish-to-Steam-Workshop)
 
