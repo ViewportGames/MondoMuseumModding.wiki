@@ -1,6 +1,6 @@
 See "Animation & Particles" example provided in the Unity Modding Project.
 
-**Looping Animations**
+### Looping Animations
 
 - **Set up your assets**
   - Create an `Animator Controller` asset (_Assets > Create > Animator Controller_), or duplicate the one in the example folder.
@@ -14,7 +14,7 @@ See "Animation & Particles" example provided in the Unity Modding Project.
   - See the [Animation Window Guide](https://docs.unity3d.com/Manual/AnimationEditorGuide.html) in the Unity Manual.
   - If you'd rather import an animation along with your mesh from your 3D software, you can do that too. Instead of creating a new `Animation` asset, you use the one that is imported. See [Animation From External Sources](https://docs.unity3d.com/Manual/AnimationsImport.html) in the Unity Manual.
 
-**Particle Systems**
+### Particle Systems
 
 [Unity Learn: Introduction to Particle Systems](https://learn.unity.com/tutorial/introduction-to-particle-systems)
 [Unity Manual: Particle System](https://docs.unity3d.com/Manual/class-ParticleSystem.html)
