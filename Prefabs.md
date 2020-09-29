@@ -19,7 +19,13 @@ Sometimes you'll have an exhibit item where parts of it extend over the edges of
 
 In the Unity Modding Project, see the example "Special Colliders".
 
+![](https://i.ibb.co/zV39bND/Prefab-Colliders.png)
 
+When creating and sizing the Box Colliders, you should try to picture what is needed to intersect with a nearby wall. It's not necessary to perfectly match the geometry of the exhibit item. For example, the collider on the T-Rex head goes down quite a bit, because the head is normally above the actual walls, but we still want to collide with them (let's not get into whether ceilings do or do not exist in Mondo Museum. That's a question for philosophers).
+
+And on the Collider component, `Is Trigger` must be checked!
+
+![](https://i.ibb.co/ydGNRCX/Prefab-Colliders-Unity.png)
 
 ***
 
