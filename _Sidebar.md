@@ -9,6 +9,7 @@
 - [Generate Paintings](https://github.com/ViewportGames/MondoMuseumModding/wiki/Generate-Paintings-from-an-Image)
 - [Create Asset Bundles](https://github.com/ViewportGames/MondoMuseumModding/wiki/Create-Asset-Bundles)
 - [Publish to Steam Workshop](https://github.com/ViewportGames/MondoMuseumModding/wiki/Publish-to-Steam-Workshop)
+- [Update the Modding Project](https://github.com/ViewportGames/MondoMuseumModding/wiki/Update-the-Unity-Modding-Project)
 
 **Game Items**
 - [Exhibit Items](https://github.com/ViewportGames/MondoMuseumModding/wiki/Exhibit-Items)
